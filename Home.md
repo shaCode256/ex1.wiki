@@ -16,7 +16,7 @@ Our project makes it available to create graphs like this, for all purposes, for
 ##What Can I use this for?
 Just an idea- you can start base a Waze maze with this!
 
-## Let's take a look inside- show ya
+## Let's take a brief look inside-
 ## Pictures to help and visualize how it's going:
 
 Creating a graph:
